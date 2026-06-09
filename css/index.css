@@ -1,0 +1,49 @@
+/* * Config del body */
+body {
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+/* * Contenedor del formulario */
+.cont-formulario {
+    background: #004aad;
+    width: 90%;
+    height: 95%;
+
+    padding: 20px 0;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px black;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    translate: -50% -54%;
+}
+
+/* * Tarjeta del login */
+.login-card {
+    width: 100%;
+    max-width: 420px;
+
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 10px 20px rgb(38, 38, 38) !important;
+
+    transition: all 0.3s ease;
+}
+.login-card:hover {
+    scale: 1.02;
+}
+
+/* * Estilos del icono */
+.icono-logo {
+    width: 64px;
+    height: 64px;
+
+    border-radius: 50%;
+    background-color: #0d6efd;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
